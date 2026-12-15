@@ -307,7 +307,9 @@ section { padding: 64px 0; }
   text-align: left;
 }
 
-.video-frame-wide, .video-frame-tall { display: flex; flex-direction: column; }
+.video-frame-wide, .video-frame-tall { flex-direction: column; }
+.video-frame-wide { display: flex; }
+.video-frame-tall { display: none; }
 
 .video-frame-wide { width: 100%; max-width: 640px; }
 .video-frame-wide video {
@@ -590,6 +592,9 @@ section { padding: 64px 0; }
   .site-nav.open { display: flex; }
 
   .nav-cta { order: 10; }
+
+  .video-frame-wide { display: none; }
+  .video-frame-tall { display: flex; }
 }
 
 @media (max-width: 520px) {
