@@ -289,6 +289,48 @@ section { padding: 64px 0; }
   text-align: center;
 }
 
+/* ---------- Video demo ---------- */
+.video-demo .section-inner { text-align: center; }
+.video-demo h2 { margin-bottom: 10px; }
+.video-demo .video-intro {
+  color: var(--text-muted);
+  max-width: 54ch;
+  margin: 0 auto 36px;
+}
+
+.video-grid {
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+.video-frame-wide, .video-frame-tall { display: flex; flex-direction: column; }
+
+.video-frame-wide { width: 100%; max-width: 640px; }
+.video-frame-wide video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.45);
+}
+
+.video-frame-tall { width: 100%; max-width: 200px; }
+.video-frame-tall video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.45);
+}
+
 /* ---------- Benefits ---------- */
 .benefit-grid,
 .feature-grid,
