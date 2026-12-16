@@ -315,7 +315,9 @@ section { padding: 64px 0; }
 .video-frame-wide video {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 9;
+  object-fit: cover;
   border-radius: var(--radius-lg);
   border: 1px solid var(--border);
   background: var(--bg-elevated);
@@ -326,7 +328,9 @@ section { padding: 64px 0; }
 .video-frame-tall video {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 9 / 16;
+  object-fit: cover;
   border-radius: 20px;
   border: 1px solid var(--border);
   background: var(--bg-elevated);
