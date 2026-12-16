@@ -134,7 +134,7 @@ section { padding: 64px 0; }
   flex: 0 0 auto;
 }
 
-.logo-mark { font-size: 1.4rem; }
+.logo-mark { width: 28px; height: 28px; display: block; flex: 0 0 auto; }
 
 .nav-toggle {
   display: none;
